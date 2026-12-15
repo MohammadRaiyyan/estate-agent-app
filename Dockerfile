@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ---- Base: Node + pnpm ---------------------------------------------------------
-FROM node:24-slim AS base
+FROM node:26-slim AS base
 RUN npm install --global pnpm@12.29.0
 WORKDIR /app
 # Manifests first, so dependency layers are cached until they change.
