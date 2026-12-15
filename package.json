@@ -22,7 +22,7 @@
     "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.0",
     "eslint-plugin-solid": "^0.20.1",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.90.0",
     "typescript": "catalog:"
   },
