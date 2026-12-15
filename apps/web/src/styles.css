@@ -1,0 +1,168 @@
+@import "@ui-sdk/core/layer.css";
+@import "@fontsource-variable/fraunces/opsz.css";
+@import "@fontsource-variable/instrument-sans/wght.css";
+@import "@fontsource-variable/noto-naskh-arabic/index.css";
+@import "@fontsource-variable/noto-sans-arabic/index.css";
+@import "tailwindcss";
+@import "@ui-sdk/core/web.css" layer(components);
+
+@custom-variant dark {
+  &:where([data-color-scheme="dark"], [data-color-scheme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where([data-color-scheme="system"], [data-color-scheme="system"] *) {
+      @slot;
+    }
+  }
+}
+
+:root,
+[data-color-scheme="system"] {
+  color-scheme: light dark;
+}
+[data-color-scheme="light"] {
+  color-scheme: light;
+}
+[data-color-scheme="dark"] {
+  color-scheme: dark;
+}
+
+/* Warm paper and ink, one green accent. Pairs checked for WCAG contrast in both schemes. */
+:root,
+[data-color-scheme] {
+  --background: light-dark(oklch(0.985 0.004 85), oklch(0.165 0.004 70));
+  --foreground: light-dark(oklch(0.21 0.012 60), oklch(0.95 0.006 85));
+  --card: light-dark(oklch(1 0 0), oklch(0.205 0.005 70));
+  --muted: light-dark(oklch(0.955 0.006 80), oklch(0.245 0.006 70));
+  --muted-foreground: light-dark(oklch(0.47 0.012 60), oklch(0.74 0.01 80));
+  --border: light-dark(oklch(0.905 0.007 80), oklch(0.3 0.006 70));
+  --input: light-dark(oklch(0.82 0.008 80), oklch(0.42 0.008 70));
+  --primary: light-dark(oklch(0.42 0.075 162), oklch(0.78 0.1 162));
+  --primary-foreground: light-dark(oklch(0.985 0.004 85), oklch(0.19 0.03 162));
+  --accent-soft: light-dark(oklch(0.95 0.025 162), oklch(0.27 0.035 162));
+  --ring: light-dark(oklch(0.5 0.09 162), oklch(0.78 0.1 162));
+  --destructive: light-dark(oklch(0.53 0.19 27), oklch(0.72 0.16 25));
+  --shadow-color: light-dark(oklch(0.3 0.02 60 / 0.08), oklch(0 0 0 / 0.4));
+
+  --ui-background: var(--card);
+  --ui-foreground: var(--foreground);
+  --ui-muted: var(--muted);
+  --ui-muted-foreground: var(--muted-foreground);
+  --ui-border: var(--border);
+  --ui-input: var(--input);
+  --ui-primary: var(--primary);
+  --ui-primary-foreground: var(--primary-foreground);
+  --ui-destructive: var(--destructive);
+  --ui-ring: var(--ring);
+  --ui-ring-border: var(--ring);
+  --ui-shadow: 0 1px 2px var(--shadow-color), 0 8px 24px var(--shadow-color);
+  --ui-radius: 0.625rem;
+  --ui-font-sans: var(--font-sans);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent-soft: var(--accent-soft);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --font-sans:
+    "Instrument Sans Variable", "Noto Sans Arabic Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces Variable", "Noto Naskh Arabic Variable", ui-serif, Georgia, serif;
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-card: 0 1px 2px var(--shadow-color), 0 10px 30px -12px var(--shadow-color);
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+  body {
+    @apply bg-background font-sans text-[15px] leading-relaxed text-foreground antialiased;
+    font-optical-sizing: auto;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--primary) 25%, transparent);
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 150% 0;
+  }
+  to {
+    background-position: -50% 0;
+  }
+}
+
+@keyframes breathe {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@utility animate-rise {
+  animation: rise 360ms var(--ease-out-soft) both;
+}
+
+@utility animate-breathe {
+  animation: breathe 1.8s ease-in-out infinite;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@utility animate-fade {
+  animation: fade 280ms ease-out both;
+}
+
+@utility skeleton {
+  background: linear-gradient(
+      100deg,
+      transparent 35%,
+      color-mix(in oklab, var(--card) 45%, transparent) 50%,
+      transparent 65%
+    )
+    color-mix(in oklab, var(--muted) 80%, transparent);
+  background-size: 250% 100%;
+  animation: shimmer 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}

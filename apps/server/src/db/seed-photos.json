@@ -1,0 +1,630 @@
+{
+  "exterior": {
+    "house": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Henry_G._Haussauer_House%2C_Amherst%2C_New_York_-_20200703.jpg/{w}px-Henry_G._Haussauer_House%2C_Amherst%2C_New_York_-_20200703.jpg",
+        "alt": "Henry G. Haussauer House, Amherst, New York - 20200703",
+        "credit": "Andre Carrotflower",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=92185723"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Harold_C._Bradley_House%2C_Prospect_Avenue_and_Van_Hise_Avenue%2C_Regent%2C_Madison%2C_WI_-_52787259487.jpg/{w}px-Harold_C._Bradley_House%2C_Prospect_Avenue_and_Van_Hise_Avenue%2C_Regent%2C_Madison%2C_WI_-_52787259487.jpg",
+        "alt": "Harold C. Bradley House, Prospect Avenue and Van Hise Avenue, Regent, Madison, WI - 52787259487",
+        "credit": "w_lemay",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=130321091"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Harold_C._Bradley_House%2C_Prospect_Avenue_and_Van_Hise_Avenue%2C_Regent%2C_Madison%2C_WI_-_52787815901.jpg/{w}px-Harold_C._Bradley_House%2C_Prospect_Avenue_and_Van_Hise_Avenue%2C_Regent%2C_Madison%2C_WI_-_52787815901.jpg",
+        "alt": "Harold C. Bradley House, Prospect Avenue and Van Hise Avenue, Regent, Madison, WI - 52787815901",
+        "credit": "w_lemay",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=130321134"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Harold_C._Bradley_House%2C_Prospect_Avenue_and_Van_Hise_Avenue%2C_Regent%2C_Madison%2C_WI.jpg/{w}px-Harold_C._Bradley_House%2C_Prospect_Avenue_and_Van_Hise_Avenue%2C_Regent%2C_Madison%2C_WI.jpg",
+        "alt": "Harold C. Bradley House, Prospect Avenue and Van Hise Avenue, Regent, Madison, WI",
+        "credit": "w_lemay",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=130320466"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Harold_C._Bradley_House%2C_Prospect_Avenue_and_Van_Hise_Avenue%2C_Regent%2C_Madison%2C_WI_-_52788213250.jpg/{w}px-Harold_C._Bradley_House%2C_Prospect_Avenue_and_Van_Hise_Avenue%2C_Regent%2C_Madison%2C_WI_-_52788213250.jpg",
+        "alt": "Harold C. Bradley House, Prospect Avenue and Van Hise Avenue, Regent, Madison, WI - 52788213250",
+        "credit": "w_lemay",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=130321101"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/F._C._GLEASON_HOUSE_%2C_JEROME_COUNTY%2C_IDAHO.jpg/{w}px-F._C._GLEASON_HOUSE_%2C_JEROME_COUNTY%2C_IDAHO.jpg",
+        "alt": "File:F. C. GLEASON HOUSE , JEROME COUNTY, IDAHO.jpg",
+        "credit": "JERRYE AND ROY KLOTZ MD",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=26984732"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/GOV._FRANK_M._BYRNE_HOUSE%2C_FAULK_COUNTY%2C_SD.JPG/{w}px-GOV._FRANK_M._BYRNE_HOUSE%2C_FAULK_COUNTY%2C_SD.JPG",
+        "alt": "File:GOV. FRANK M. BYRNE HOUSE, FAULK COUNTY, SD.JPG",
+        "credit": "JERRYE AND ROY KLOTZ, MD",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=27287291"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/GRANDCHAMP_HOUSE%3B_THOMPSON_FALLS%2C_SANDERS_COUNTY.jpg/{w}px-GRANDCHAMP_HOUSE%3B_THOMPSON_FALLS%2C_SANDERS_COUNTY.jpg",
+        "alt": "GRANDCHAMP HOUSE; THOMPSON FALLS, SANDERS COUNTY",
+        "credit": "JERRYE AND ROY KLOTZ MD",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=27067126"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/John_F._Brewer_House_001.jpg/{w}px-John_F._Brewer_House_001.jpg",
+        "alt": "John F. Brewer House 001",
+        "credit": "Brandonrush",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=36384964"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/GRAS_HOUSE%2C_ROCK_SPRINGS%2C_SWEETWATER_COUNTYT.jpg/{w}px-GRAS_HOUSE%2C_ROCK_SPRINGS%2C_SWEETWATER_COUNTYT.jpg",
+        "alt": "GRAS HOUSE, ROCK SPRINGS, SWEETWATER COUNTYT",
+        "credit": "JERRYE AND ROY KLOTZ MD",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=26898349"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/D._H._AND_LEAH_CURRAN_HOUSE%2C_POTTER_COUNTY%2C_SD.JPG/{w}px-D._H._AND_LEAH_CURRAN_HOUSE%2C_POTTER_COUNTY%2C_SD.JPG",
+        "alt": "D. H. AND LEAH CURRAN HOUSE, POTTER COUNTY, SD",
+        "credit": "JERRYE AND ROY KLOTZ MD",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=27287086"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/HOYT_HOUSE%2C_THOMPSON_FALLS%2C_SANDERS_COUNTY.jpg/{w}px-HOYT_HOUSE%2C_THOMPSON_FALLS%2C_SANDERS_COUNTY.jpg",
+        "alt": "HOYT HOUSE, THOMPSON FALLS, SANDERS COUNTY",
+        "credit": "JERRYE AND ROY KLOTZ MD",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=27067112"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/MELROSE-RUGBY_HISTORIC_DISTRICT%2C_ROANOKE_CITY.jpg/{w}px-MELROSE-RUGBY_HISTORIC_DISTRICT%2C_ROANOKE_CITY.jpg",
+        "alt": "File:MELROSE-RUGBY HISTORIC DISTRICT, ROANOKE CITY.jpg",
+        "credit": "Jerrye & Roy Klotz, MD",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=36892032"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Steffens_Drewa_House%2C_Galveston.jpg/{w}px-Steffens_Drewa_House%2C_Galveston.jpg",
+        "alt": "File:Steffens Drewa House, Galveston.jpg",
+        "credit": "Jim Evans",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=20476997"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/R._H._and_Jessie_Bell_House.jpg/{w}px-R._H._and_Jessie_Bell_House.jpg",
+        "alt": "R. H. and Jessie Bell House",
+        "credit": "Tamanoeconomico",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=70354941"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/E._J._BLAZEK_HOUSE%2C_BRYAN%2C_BRAZOS_COUNTY%2C_TX.jpg/{w}px-E._J._BLAZEK_HOUSE%2C_BRYAN%2C_BRAZOS_COUNTY%2C_TX.jpg",
+        "alt": "File:E. J. BLAZEK HOUSE, BRYAN, BRAZOS COUNTY, TX.jpg",
+        "credit": "JERRYE & ROY KLOTZ, M.D.",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=44405020"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/BAKER_BUNGALOW%2C_SPEARFISH%2C_LAWRENCE_COUNTY%2C_SD.jpg/{w}px-BAKER_BUNGALOW%2C_SPEARFISH%2C_LAWRENCE_COUNTY%2C_SD.jpg",
+        "alt": "BAKER BUNGALOW, SPEARFISH, LAWRENCE COUNTY, SD",
+        "credit": "JERRYE AND ROY KLOTZ MD",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=27272384"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Craftsman_house%2C_Wallingford_-_Flickr_-_brewbooks.jpg/{w}px-Craftsman_house%2C_Wallingford_-_Flickr_-_brewbooks.jpg",
+        "alt": "Craftsman house, Wallingford - Flickr - brewbooks",
+        "credit": "brewbooks from near Seattle, USA",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=91962394"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Rhinehart_House%2C_Webster%2C_NC_%2839650363493%29.jpg/{w}px-Rhinehart_House%2C_Webster%2C_NC_%2839650363493%29.jpg",
+        "alt": "Rhinehart House, Webster, NC (39650363493)",
+        "credit": "Warren LeMay from Cincinnati, OH, United States",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=77934567"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Peter_Hershey_House%2C_Amherst%2C_New_York_-_20200630.jpg/{w}px-Peter_Hershey_House%2C_Amherst%2C_New_York_-_20200630.jpg",
+        "alt": "Peter Hershey House, Amherst, New York - 20200630",
+        "credit": "Andre Carrotflower",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=92149497"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Zwetsch-Payne-Clarke_House%2C_Buffalo%2C_New_York_-_20220607.jpg/{w}px-Zwetsch-Payne-Clarke_House%2C_Buffalo%2C_New_York_-_20220607.jpg",
+        "alt": "Zwetsch-Payne-Clarke House, Buffalo, New York - 20220607",
+        "credit": "Andre Carrotflower",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=119546218"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Clara_Hill_House.jpg/{w}px-Clara_Hill_House.jpg",
+        "alt": "Clara Hill House",
+        "credit": "Tamanoeconomico",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=70354935"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Swanson_Gardner_House_Shawnee_Co_KS_north_and_east_facades.jpg/{w}px-Swanson_Gardner_House_Shawnee_Co_KS_north_and_east_facades.jpg",
+        "alt": "Swanson Gardner House Shawnee Co KS north and east facades",
+        "credit": "SharonPapierdreams",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=187670400"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/3223_Gladstone_Blvd_%28This_7696_square_foot_single_family_home_has_6_bedrooms_and_2_bath._Y.b._1905%29._-_Kansas_City%2C_Missouri_-_Historic_Pendleton_Heights_-_panoramio.jpg/{w}px-3223_Gladstone_Blvd_%28This_7696_square_foot_single_family_home_has_6_bedrooms_and_2_bath._Y.b._1905%29._-_Kansas_City%2C_Missouri_-_Historic_Pendleton_Heights_-_panoramio.jpg",
+        "alt": "File:3223 Gladstone Blvd (This 7696 square foot single family home has 6 bedrooms and 2 bath. Y.b. 1905). - Kansas City, Missouri - Historic",
+        "credit": "MARELBU",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=53605311"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/512_Garfield_Avenue_%28year_b._1890%29_-_Kansas_City%2C_Missouri_-_Historic_Pendleton_Heights_%28This_2408_sq.f._single_family_home_has_5_bedrooms_and_2_bath.%29_-_panoramio.jpg/{w}px-512_Garfield_Avenue_%28year_b._1890%29_-_Kansas_City%2C_Missouri_-_Historic_Pendleton_Heights_%28This_2408_sq.f._single_family_home_has_5_bedrooms_and_2_bath.%29_-_panoramio.jpg",
+        "alt": "File:512 Garfield Avenue (year b. 1890) - Kansas City, Missouri - Historic Pendleton Heights (This 2408 sq.f. single family home has 5 bedro",
+        "credit": "MARELBU",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=53605616"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Single_Family_Home_in_Eugene%27s_Santa_Clara_Neighborhood.jpg/{w}px-Single_Family_Home_in_Eugene%27s_Santa_Clara_Neighborhood.jpg",
+        "alt": "Single Family Home in Eugene's Santa Clara Neighborhood",
+        "credit": "Rick Obst",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=185080294"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/308_Garfield_Avenue_-_Jefferson_Homes_for_Women_%28_This_5195_square_foot_single_family_home_has_6_bedrooms_and_3.0_bath._Y.b._1886%29_-_Kansas_City%2C_Missouri_-_Historic_Pendleton_Heights_-_panoramio.jpg/{w}px-308_Garfield_Avenue_-_Jefferson_Homes_for_Women_%28_This_5195_square_foot_single_family_home_has_6_bedrooms_and_3.0_bath._Y.b._1886%29_-_Kansas_City%2C_Missouri_-_Historic_Pendleton_Heights_-_panoramio.jpg",
+        "alt": "308 Garfield Avenue - Jefferson Homes for Women ( This 5195 square foot single family home has 6 bedrooms and 3.0 bath. Y.b. 1886) - Kansas ",
+        "credit": "MARELBU",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=53612816"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Single_family_home_in_Falls_Church.jpg/{w}px-Single_family_home_in_Falls_Church.jpg",
+        "alt": "Single family home in Falls Church",
+        "credit": "Ser Amantio di Nicolao",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=84393242"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Jacobs_First_House_-_back_02.jpg/{w}px-Jacobs_First_House_-_back_02.jpg",
+        "alt": "Jacobs First House - back 02",
+        "credit": "James Steakley",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=44861582"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Modern_house_exterior_with_red_roof_and_landscaped_garden_under_clear_blue_sky.jpg/{w}px-Modern_house_exterior_with_red_roof_and_landscaped_garden_under_clear_blue_sky.jpg",
+        "alt": "Modern house exterior with red roof and landscaped garden under clear blue sky",
+        "credit": "Shixart1985",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=189521339"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Harry_G._Miller_Residence.jpg/{w}px-Harry_G._Miller_Residence.jpg",
+        "alt": "Harry G. Miller Residence",
+        "credit": "Kvonachen",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=51511135"
+      }
+    ],
+    "townhouse": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Astor_Row_32-60_West_130th_Street.jpg/{w}px-Astor_Row_32-60_West_130th_Street.jpg",
+        "alt": "Astor Row 32-60 West 130th Street",
+        "credit": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=32137174"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/CBD11Oct07JuliaRowBack.jpg/{w}px-CBD11Oct07JuliaRowBack.jpg",
+        "alt": "CBD11Oct07JuliaRowBack",
+        "credit": "Infrogmation of New Orleans",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=2904158"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Behind_the_fa%C3%A7ades_of_Northside%E2%80%99s_Hamilton_Ave_stands_a_neat_row_of_townhouses%2C_each_one_a_unique_pastel_hue.jpg/{w}px-Behind_the_fa%C3%A7ades_of_Northside%E2%80%99s_Hamilton_Ave_stands_a_neat_row_of_townhouses%2C_each_one_a_unique_pastel_hue.jpg",
+        "alt": "Behind the façades of Northside’s Hamilton Ave stands a neat row of townhouses, each one a unique pastel hue",
+        "credit": "Sally Wendt",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=95686105"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/East_19th_townhouses.jpg/{w}px-East_19th_townhouses.jpg",
+        "alt": "File:East 19th townhouses.jpg",
+        "credit": "Beyond My Ken",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=10041761"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Queen%27s_Avenue%2C_Bicester.jpg/{w}px-Queen%27s_Avenue%2C_Bicester.jpg",
+        "alt": "Queen's Avenue, Bicester",
+        "credit": "Ἀδρήστεια",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=130559181"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/428-450_West_23rd_St.jpg/{w}px-428-450_West_23rd_St.jpg",
+        "alt": "428-450 West 23rd St",
+        "credit": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=11770156"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/DFC_1616_A_row_of_connected_townhouses_with_peaked_roofs_and_balconies_lining_a_quiet_neighborhood_street.jpg/{w}px-DFC_1616_A_row_of_connected_townhouses_with_peaked_roofs_and_balconies_lining_a_quiet_neighborhood_street.jpg",
+        "alt": "DFC 1616 A row of connected townhouses with peaked roofs and balconies lining a quiet neighborhood street",
+        "credit": "PattayaPatrol",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=191339496"
+      }
+    ],
+    "apartment": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/757_New_Hampshire_Ave_2.jpg/{w}px-757_New_Hampshire_Ave_2.jpg",
+        "alt": "757 New Hampshire Ave 2",
+        "credit": "Downtowngal",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=24903868"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/757_New_Hampshire_Ave_1.jpg/{w}px-757_New_Hampshire_Ave_1.jpg",
+        "alt": "757 New Hampshire Ave 1",
+        "credit": "Downtowngal",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=24903869"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Rear_of_Former_Austral_Picture_Theatre_Collingwood.jpg/{w}px-Rear_of_Former_Austral_Picture_Theatre_Collingwood.jpg",
+        "alt": "Rear of Former Austral Picture Theatre Collingwood",
+        "credit": "Jimmyjrg",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=110892011"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Quisling_Towers_Apartments%2C_Gilman_Street_and_Wisconsin_Avenue%2C_Mansion_Hill%2C_Madison%2C_WI.jpg/{w}px-Quisling_Towers_Apartments%2C_Gilman_Street_and_Wisconsin_Avenue%2C_Mansion_Hill%2C_Madison%2C_WI.jpg",
+        "alt": "Quisling Towers Apartments, Gilman Street and Wisconsin Avenue, Mansion Hill, Madison, WI",
+        "credit": "w_lemay",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=129877122"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/The_Chronicle_Building%2C_Sprague_Avenue_and_Monroe_Street%2C_Spokane%2C_WA_%2853791451809%29.jpg/{w}px-The_Chronicle_Building%2C_Sprague_Avenue_and_Monroe_Street%2C_Spokane%2C_WA_%2853791451809%29.jpg",
+        "alt": "The Chronicle Building, Sprague Avenue and Monroe Street, Spokane, WA (53791451809)",
+        "credit": "Warren LeMay from Chicago, IL, United States",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=149809088"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Governor_Hotel_Building%2C_Market_Street_and_4th_Street%2C_Harrisburg%2C_PA.jpg/{w}px-Governor_Hotel_Building%2C_Market_Street_and_4th_Street%2C_Harrisburg%2C_PA.jpg",
+        "alt": "Governor Hotel Building, Market Street and 4th Street, Harrisburg, PA",
+        "credit": "Warren LeMay",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=130772145"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Quisling_Towers_Apartments%2C_Gilman_Street_and_Wisconsin_Avenue%2C_Mansion_Hill%2C_Madison%2C_WI_-_52762376232.jpg/{w}px-Quisling_Towers_Apartments%2C_Gilman_Street_and_Wisconsin_Avenue%2C_Mansion_Hill%2C_Madison%2C_WI_-_52762376232.jpg",
+        "alt": "Quisling Towers Apartments, Gilman Street and Wisconsin Avenue, Mansion Hill, Madison, WI - 52762376232",
+        "credit": "w_lemay",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=129877966"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Vintage_Flats_Apartments_-_fmr_Visco-Meter_Corporation%2C_Buerk_Tool_et_al._-_Buffalo%2C_New_York_-_20230204.jpg/{w}px-Vintage_Flats_Apartments_-_fmr_Visco-Meter_Corporation%2C_Buerk_Tool_et_al._-_Buffalo%2C_New_York_-_20230204.jpg",
+        "alt": "Vintage Flats Apartments - fmr Visco-Meter Corporation, Buerk Tool et al. - Buffalo, New York - 20230204",
+        "credit": "Andre Carrotflower",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=128818969"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ely_and_Walker_Dry_Goods_Company_Building_%28Ely_Walker_Lofts%29%2C_Washington_Avenue%2C_St._Louis%2C_MO.jpg/{w}px-Ely_and_Walker_Dry_Goods_Company_Building_%28Ely_Walker_Lofts%29%2C_Washington_Avenue%2C_St._Louis%2C_MO.jpg",
+        "alt": "Ely and Walker Dry Goods Company Building (Ely Walker Lofts), Washington Avenue, St. Louis, MO",
+        "credit": "w_lemay",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=141203173"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/5720_Decarie_Blvd%2C_Montreal_%282%29_-_Murder_Location.jpg/{w}px-5720_Decarie_Blvd%2C_Montreal_%282%29_-_Murder_Location.jpg",
+        "alt": "5720 Decarie Blvd, Montreal (2) - Murder Location",
+        "credit": "Coastal Elite from Halifax, Canada",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=85877165"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/E.S._Levy_Building_--_Galveston%2C_Texas.jpg/{w}px-E.S._Levy_Building_--_Galveston%2C_Texas.jpg",
+        "alt": "E.S. Levy Building -- Galveston, Texas",
+        "credit": "Jim Evans",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=87484923"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Seattle_-_The_Chelsea_01.jpg/{w}px-Seattle_-_The_Chelsea_01.jpg",
+        "alt": "Seattle - The Chelsea 01",
+        "credit": "Joe Mabel",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=2723413"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Lorne_Terrace_fromsouthwest_corner.jpg/{w}px-Lorne_Terrace_fromsouthwest_corner.jpg",
+        "alt": "Lorne Terrace fromsouthwest corner",
+        "credit": "Abbeywood",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=21986178"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/William_Borah_Apartments.JPG/{w}px-William_Borah_Apartments.JPG",
+        "alt": "William Borah Apartments",
+        "credit": "APK",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=4113018"
+      }
+    ],
+    "condo": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Condominium_building_apartments%2C_2511_Eutaw_Place%2C_Baltimore%2C_MD_21217_%2840349437443%29.jpg/{w}px-Condominium_building_apartments%2C_2511_Eutaw_Place%2C_Baltimore%2C_MD_21217_%2840349437443%29.jpg",
+        "alt": "Condominium building apartments, 2511 Eutaw Place, Baltimore, MD 21217 (40349437443)",
+        "credit": "Baltimore Heritage from Baltimore, MD, USA",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=85192307"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Condominium_building_apartments%2C_2511_Eutaw_Place%2C_Baltimore%2C_MD_21217_%2847261995482%29.jpg/{w}px-Condominium_building_apartments%2C_2511_Eutaw_Place%2C_Baltimore%2C_MD_21217_%2847261995482%29.jpg",
+        "alt": "Condominium building apartments, 2511 Eutaw Place, Baltimore, MD 21217 (47261995482)",
+        "credit": "Baltimore Heritage from Baltimore, MD, USA",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=85192310"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Ritz_AC.jpg/{w}px-Ritz_AC.jpg",
+        "alt": "Ritz AC",
+        "credit": "Paul Lowry",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=15619461"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/2201-2209_Massachusetts_Avenue%2C_NW.JPG/{w}px-2201-2209_Massachusetts_Avenue%2C_NW.JPG",
+        "alt": "File:2201-2209 Massachusetts Avenue, NW.JPG",
+        "credit": "APK thinks he's ready for his closeup.'",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=18213098"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/2125_S_Street_NW.JPG/{w}px-2125_S_Street_NW.JPG",
+        "alt": "2125 S Street NW",
+        "credit": "AgnosticPreachersKid",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=7648727"
+      }
+    ]
+  },
+  "interior": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/SZ_%E6%B7%B1%E5%9C%B3%E5%8D%9A%E7%89%A9%E9%A4%A8_Shenzhen_Museum_Deng_Xiaoping%27s_visit_stay_behind_hotel_living_room_interior_April_2016_DSC.jpg/{w}px-SZ_%E6%B7%B1%E5%9C%B3%E5%8D%9A%E7%89%A9%E9%A4%A8_Shenzhen_Museum_Deng_Xiaoping%27s_visit_stay_behind_hotel_living_room_interior_April_2016_DSC.jpg",
+      "alt": "SZ 深圳博物館 Shenzhen Museum Deng Xiaoping's visit stay behind hotel living room interior April 2016 DSC",
+      "credit": "Washunchuaobha",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=49973586"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/HK_IFC_FV_%E6%9B%89%E8%96%88_High_Place_18B_showflat_living_room_interior_Dec-2013.JPG/{w}px-HK_IFC_FV_%E6%9B%89%E8%96%88_High_Place_18B_showflat_living_room_interior_Dec-2013.JPG",
+      "alt": "File:HK IFC FV 曉薈 High Place 18B showflat living room interior Dec-2013.JPG",
+      "credit": "Guaopengtakcm",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=30128505"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Soviet-era_Estonian_room_in_a_museum.jpg/{w}px-Soviet-era_Estonian_room_in_a_museum.jpg",
+      "alt": "Soviet-era Estonian room in a museum",
+      "credit": "JIP",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=86396473"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Workout_space_with_weights_and_exercise_mat_in_a_modern_living_room.jpg/{w}px-Workout_space_with_weights_and_exercise_mat_in_a_modern_living_room.jpg",
+      "alt": "Workout space with weights and exercise mat in a modern living room",
+      "credit": "Shixart1985",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=186749549"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg/{w}px-Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg",
+      "alt": "Modern living room with stylish furniture and a view of the outdoors in a cozy apartment setting",
+      "credit": "Shixart1985",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=187101720"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Modern_living_room_with_large_windows_showing_view_of_trees_and_lake_in_daylight.jpg/{w}px-Modern_living_room_with_large_windows_showing_view_of_trees_and_lake_in_daylight.jpg",
+      "alt": "Modern living room with large windows showing view of trees and lake in daylight",
+      "credit": "Shixart1985",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=195256271"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Living_Room.jpg/{w}px-Living_Room.jpg",
+      "alt": "Living Room",
+      "credit": "Tim Collins",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=19290124"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/2018_Ranch_Style_house_interior_Arlington_Texas_%2834%29.jpg/{w}px-2018_Ranch_Style_house_interior_Arlington_Texas_%2834%29.jpg",
+      "alt": "2018 Ranch Style house interior Arlington Texas (34)",
+      "credit": "Gerardolagunes",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=74814833"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2018_Ranch_Style_house_interior_Arlington_Texas_%2873%29.jpg/{w}px-2018_Ranch_Style_house_interior_Arlington_Texas_%2873%29.jpg",
+      "alt": "2018 Ranch Style house interior Arlington Texas (73)",
+      "credit": "Gerardolagunes",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=74816540"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/2018_Ranch_Style_house_interior_Arlington_Texas_%2849%29.jpg/{w}px-2018_Ranch_Style_house_interior_Arlington_Texas_%2849%29.jpg",
+      "alt": "2018 Ranch Style house interior Arlington Texas (49)",
+      "credit": "Gerardolagunes",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=74816505"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/2018_Ranch_Style_house_interior_Arlington_Texas_%2847%29.jpg/{w}px-2018_Ranch_Style_house_interior_Arlington_Texas_%2847%29.jpg",
+      "alt": "2018 Ranch Style house interior Arlington Texas (47)",
+      "credit": "Gerardolagunes",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=74816502"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/2018_Ranch_Style_house_interior_Arlington_Texas_%2823%29.jpg/{w}px-2018_Ranch_Style_house_interior_Arlington_Texas_%2823%29.jpg",
+      "alt": "2018 Ranch Style house interior Arlington Texas (23)",
+      "credit": "Gerardolagunes",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=74814825"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/2018_Ranch_Style_house_interior_Arlington_Texas_%2851%29.jpg/{w}px-2018_Ranch_Style_house_interior_Arlington_Texas_%2851%29.jpg",
+      "alt": "2018 Ranch Style house interior Arlington Texas (51)",
+      "credit": "Gerardolagunes",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=74816508"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Interior%2C_Duncan_House%2C_Polymath_Park%2C_Acme%2C_PA.jpg/{w}px-Interior%2C_Duncan_House%2C_Polymath_Park%2C_Acme%2C_PA.jpg",
+      "alt": "Interior, Duncan House, Polymath Park, Acme, PA",
+      "credit": "w_lemay",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=133834527"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Modern_luxury_living_room_with_kitchen_interior.jpg/{w}px-Modern_luxury_living_room_with_kitchen_interior.jpg",
+      "alt": "Modern luxury living room with kitchen interior",
+      "credit": "Shixart1985",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=192968130"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/House_interior_in_Brisbane_2014_04.JPG/{w}px-House_interior_in_Brisbane_2014_04.JPG",
+      "alt": "House interior in Brisbane 2014 04",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=32870653"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Interior%2C_Duncan_House%2C_Polymath_Park%2C_Acme%2C_PA_-_53006074604.jpg/{w}px-Interior%2C_Duncan_House%2C_Polymath_Park%2C_Acme%2C_PA_-_53006074604.jpg",
+      "alt": "Interior, Duncan House, Polymath Park, Acme, PA - 53006074604",
+      "credit": "w_lemay",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=133834715"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/House_interior_in_Brisbane_2014_02.jpg/{w}px-House_interior_in_Brisbane_2014_02.jpg",
+      "alt": "House interior in Brisbane 2014 02",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=32870538"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/House_interior_in_Brisbane_2014_03.JPG/{w}px-House_interior_in_Brisbane_2014_03.JPG",
+      "alt": "House interior in Brisbane 2014 03",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=32870654"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/House_interior_in_Brisbane_2014_08.JPG/{w}px-House_interior_in_Brisbane_2014_08.JPG",
+      "alt": "House interior in Brisbane 2014 08",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=32870655"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Modern_dining_area_with_stylish_table_and_chairs_in_cozy_interior_design.jpg/{w}px-Modern_dining_area_with_stylish_table_and_chairs_in_cozy_interior_design.jpg",
+      "alt": "Modern dining area with stylish table and chairs in cozy interior design",
+      "credit": "Shixart1985",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=187101716"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Interior%2C_Duncan_House%2C_Polymath_Park%2C_Acme%2C_PA_-_53006075534.jpg/{w}px-Interior%2C_Duncan_House%2C_Polymath_Park%2C_Acme%2C_PA_-_53006075534.jpg",
+      "alt": "Interior, Duncan House, Polymath Park, Acme, PA - 53006075534",
+      "credit": "w_lemay",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=133834742"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/House_interior_in_Brisbane_2014_05.JPG/{w}px-House_interior_in_Brisbane_2014_05.JPG",
+      "alt": "House interior in Brisbane 2014 05",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=32870652"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/2018_Ranch_Style_house_interior_Arlington_Texas_%2811%29.jpg/{w}px-2018_Ranch_Style_house_interior_Arlington_Texas_%2811%29.jpg",
+      "alt": "2018 Ranch Style house interior Arlington Texas (11)",
+      "credit": "Gerardolagunes",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=74814812"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/2018_Ranch_Style_house_interior_Arlington_Texas_%2865%29.jpg/{w}px-2018_Ranch_Style_house_interior_Arlington_Texas_%2865%29.jpg",
+      "alt": "2018 Ranch Style house interior Arlington Texas (65)",
+      "credit": "Gerardolagunes",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=74816524"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/HK_Ka_Wah_Centre_showflat_%E6%B7%B1%E7%81%A39_Marinella_T6-A_bedroom_interior_Oct-2011.jpg/{w}px-HK_Ka_Wah_Centre_showflat_%E6%B7%B1%E7%81%A39_Marinella_T6-A_bedroom_interior_Oct-2011.jpg",
+      "alt": "HK Ka Wah Centre showflat 深灣9 Marinella T6-A bedroom interior Oct-2011",
+      "credit": "GardenKings",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=16887703"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bedroom%2C_Interior_of_apartment_in_Brisbane%2C_2025%2C_01.jpg/{w}px-Bedroom%2C_Interior_of_apartment_in_Brisbane%2C_2025%2C_01.jpg",
+      "alt": "Bedroom, Interior of apartment in Brisbane, 2025, 01",
+      "credit": "Chris Olszewski",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=168790719"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Bedroom%2C_Interior_of_apartment_in_Brisbane%2C_2025%2C_02.jpg/{w}px-Bedroom%2C_Interior_of_apartment_in_Brisbane%2C_2025%2C_02.jpg",
+      "alt": "Bedroom, Interior of apartment in Brisbane, 2025, 02",
+      "credit": "Chris Olszewski",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=168790720"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/HK_Wan_Chai_Hopewell_Centre_8th_floor_showflat_%E7%81%A3%E4%BB%94_The_Avenue_%E5%9B%8D%E6%BB%99_bedroom_interior_Dec-2013_02.JPG/{w}px-HK_Wan_Chai_Hopewell_Centre_8th_floor_showflat_%E7%81%A3%E4%BB%94_The_Avenue_%E5%9B%8D%E6%BB%99_bedroom_interior_Dec-2013_02.JPG",
+      "alt": "File:HK Wan Chai Hopewell Centre 8th floor showflat 灣仔 The Avenue 囍滙 bedroom interior Dec-2013 02.JPG",
+      "credit": "Bomshanhochun",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=29966661"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/THEbedatmandalaybay.jpg/{w}px-THEbedatmandalaybay.jpg",
+      "alt": "File:THEbedatmandalaybay.jpg",
+      "credit": "Tom Eppenberger Jr. at Flickr",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=2190789"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Jubilee_Campus_MMB_%C2%AB29_Melton_Hall.jpg/{w}px-Jubilee_Campus_MMB_%C2%AB29_Melton_Hall.jpg",
+      "alt": "File:Jubilee Campus MMB «29 Melton Hall.jpg",
+      "credit": "mattbuck (category)",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=21923163"
+    }
+  ]
+}
